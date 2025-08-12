@@ -1,0 +1,5 @@
+why to use the MOngoose?
+Its a Object Data Modelling library for Mongo Db and Nodejs also it is used 
+to represent the data as an object in a programming language. 
+
+SALT VALUE: WELL IT IS THE COMPUTATIONAL COST OF THE HASHING. 10 REPRESENTS THE HIGHEST AMOUNT OF COMPUTATION COST AND HIGHEST SECURITY AND THE LOWER ONES REPRESNT CHEAP COMPUTATIONAL COST WHILE NOT SO GOOD ENCRYPTION

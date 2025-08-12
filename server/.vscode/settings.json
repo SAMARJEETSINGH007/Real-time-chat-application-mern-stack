@@ -1,0 +1,21 @@
+{"better-comments.tags":[
+    {
+      "tag": "TEST",
+      "color": "#26D1AE",
+      "strikethrough": false,
+      "underline": false,
+      "backgroundColor": "transparent",
+      "bold": false,
+      "italic": false
+    },
+    {
+      "tag": "CHANGE",
+      "color": "#ffd700 ",
+      "strikethrough": false,
+      "underline": true,
+      "backgroundColor": "transparent",
+      "bold": false,
+      "italic": false
+    }
+  ]
+}
